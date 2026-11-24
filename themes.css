@@ -1,0 +1,143 @@
+/* v22 (20.11.2026) — три светлые палитры поверх v21.
+   Принцип (Pantone 2026 Cloud Dancer, WGSN 2027, Belmond / Le Sirenuse / Aman):
+   светлая тёплая основа, тёмный текст, один фирменный оттенок, цвет — из фото и видео.
+   Оранжевый (или глина) — только заливка кнопки, никогда не текст на тёмном. */
+html[data-theme=positano]{
+  --t-bg:#F3F0EA; --t-bg2:#E8EFEA; --t-card:#FFFFFF; --t-ink:#16302A; --t-muted:#5B6B65; --t-line:#D9E2DC;
+  --t-accent:#0A6E5A; --t-deep:#0B4F43; --t-soft:#E2EDE7; --t-hero-em:#CFEBDD;
+  --t-btn:#F59F43; --t-btn-h:#E8892A; --t-btn-ink:#1E1406;
+  --t-sea1:#DDECE6; --t-sea2:#CBE1D9; --t-land:#FBF9F5; --t-route:#E8892A;
+}
+html[data-theme=blue]{
+  --t-bg:#F6F5F1; --t-bg2:#ECF0F8; --t-card:#FFFFFF; --t-ink:#131F38; --t-muted:#5A6477; --t-line:#DCE2EE;
+  --t-accent:#2D5BD8; --t-deep:#1E3E9C; --t-soft:#E5ECFB; --t-hero-em:#D4E1FF;
+  --t-btn:#C8735A; --t-btn-h:#B5624A; --t-btn-ink:#FFFFFF;
+  --t-sea1:#E4ECFA; --t-sea2:#D2DEF6; --t-land:#FBFAF7; --t-route:#2D5BD8;
+}
+html[data-theme=mono]{
+  --t-bg:#F2EFEA; --t-bg2:#E9E5DE; --t-card:#FFFFFF; --t-ink:#1A1918; --t-muted:#67625B; --t-line:#DDD8D0;
+  --t-accent:#1A1918; --t-deep:#22211F; --t-soft:#EAE6DF; --t-hero-em:#FFFFFF;
+  --t-btn:#F59F43; --t-btn-h:#E8892A; --t-btn-ink:#1E1406;
+  --t-sea1:#EAE7E1; --t-sea2:#DFDBD3; --t-land:#FCFBF8; --t-route:#1A1918;
+}
+html[data-theme]{--sea:var(--t-deep);--sea2:var(--t-deep);--azure:var(--t-accent);--sky:var(--t-soft);--sand:var(--t-bg);--ink:var(--t-ink);--muted:var(--t-muted);--line:var(--t-line);--coral:var(--t-btn);--coral-d:var(--t-btn-h);--terra:var(--t-accent)}
+html[data-theme] body{background:var(--t-bg);color:var(--t-ink)}
+html[data-theme] h1,html[data-theme] h2,html[data-theme] h3{color:var(--t-ink)}
+html[data-theme] h2 em{color:var(--t-accent)}
+html[data-theme] .sec .kicker,html[data-theme] .kicker.dark{color:var(--t-accent)}
+html[data-theme] .dot{background:var(--t-accent);animation:none}
+html[data-theme] .btn{background:var(--t-btn);color:var(--t-btn-ink);box-shadow:none}
+html[data-theme] .btn:hover{background:var(--t-btn-h)}
+html[data-theme] .btn-ghost{background:rgba(255,255,255,.14);color:#fff}
+html[data-theme] .hand{color:var(--t-accent)}
+
+/* шапка */
+html[data-theme] .top.solid{background:rgba(255,255,255,.92);box-shadow:0 1px 0 var(--t-line)}
+html[data-theme] .top.solid .nav a,html[data-theme] .top.solid .top-phone{color:var(--t-ink)}
+html[data-theme] .nav a::after{background:var(--t-accent)}
+
+/* первый экран: видео */
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+html[data-theme] .hero{background:var(--t-deep)}
+html[data-theme] .hero::before{background:linear-gradient(90deg,rgba(10,20,22,.6) 0%,rgba(10,20,22,.3) 50%,rgba(10,20,22,0) 100%),linear-gradient(0deg,rgba(10,20,22,.35),transparent 40%)}
+html[data-theme] .hero h1{color:#fff}
+html[data-theme] .hero h1 em{color:var(--t-hero-em)}
+html[data-theme] .hero .kicker{color:#fff}
+html[data-theme] .hero .dot{background:#fff}
+html[data-theme] .pass{background:var(--t-card);transform:none;animation-name:passInM}
+html[data-theme] .pass-price,html[data-theme] .pass-foot{color:var(--t-ink)}
+html[data-theme] .pass-foot a,html[data-theme] .pass-ship{color:var(--t-accent)}
+html[data-theme] .pass-list li{border-top-color:var(--t-line)}
+html[data-theme] .pass-list .ok{background:var(--t-accent)}
+html[data-theme] .pass-perf{background:none;margin:10px 0 0;height:1px}
+html[data-theme] .pass-perf::after{left:0;right:0;border-top:1px dashed var(--t-line)}
+
+/* бегущая строка */
+html[data-theme] .ticker{background:var(--t-accent)}
+html[data-theme] .ticker span{color:#fff}
+html[data-theme] .ticker span::after{background:#fff}
+
+/* секции */
+html[data-theme] .why,html[data-theme] .onboard,html[data-theme] .trust{background:var(--t-bg)}
+html[data-theme] .routes,html[data-theme] .faq,html[data-theme] .quiz-sec{background:var(--t-card)}
+html[data-theme] .stat{background:var(--t-card)}
+html[data-theme] .stat::before{background:var(--t-soft)}
+html[data-theme] .stat b,html[data-theme] .stat:last-child b{color:var(--t-accent)}
+
+/* карта */
+html[data-theme] .map-card{background:linear-gradient(180deg,var(--t-sea1),var(--t-sea2))}
+html[data-theme] .map .land{fill:var(--t-land);stroke:var(--t-line)}
+html[data-theme] .map .route{stroke:var(--t-route)}
+html[data-theme] .map .route-all{stroke:rgba(0,0,0,.16)}
+html[data-theme] .map .port circle.pt{stroke:var(--t-ink)}
+html[data-theme] .map .port.on circle.pt,html[data-theme] .map .port .halo{fill:var(--t-route)}
+html[data-theme] .map .port text{fill:var(--t-ink);stroke:var(--t-land)}
+html[data-theme] .map .ship circle{fill:var(--t-ink)}
+html[data-theme] .play{background:var(--t-ink)}
+html[data-theme] .play:hover{background:var(--t-accent)}
+html[data-theme] .days button{color:var(--t-ink)}
+html[data-theme] .days button[aria-selected=true]{background:var(--t-ink);border-color:var(--t-ink);color:#fff}
+html[data-theme] .days button[aria-selected=true] small{color:rgba(255,255,255,.75)}
+html[data-theme] .rt-tab[aria-selected=true]{border-color:var(--t-accent);background:var(--t-soft);box-shadow:none}
+html[data-theme] .day-card{background:var(--t-card);color:var(--t-ink);border:1px solid var(--t-line)}
+html[data-theme] .day-card h3{color:var(--t-ink)}
+html[data-theme] .day-n{color:var(--t-accent)}
+html[data-theme] .day-country{color:var(--t-muted)}
+html[data-theme] .day-time span{background:var(--t-soft);color:var(--t-ink)}
+html[data-theme] .day-text{color:var(--t-muted)}
+html[data-theme] .fact{background:var(--t-bg)}
+html[data-theme] .fact b{color:var(--t-ink)}
+html[data-theme] .fact.cta{background:var(--t-btn);color:var(--t-btn-ink)}
+html[data-theme] .fact.cta:hover{background:var(--t-btn-h)}
+
+/* что в цене */
+html[data-theme] .price{background:var(--t-bg2);color:var(--t-ink)}
+html[data-theme] .price::before{display:none}
+html[data-theme] .price h2{color:var(--t-ink)}
+html[data-theme] .price h2 em,html[data-theme] .price .kicker{color:var(--t-accent)}
+html[data-theme] .price .lead{color:var(--t-muted)}
+html[data-theme] .ticket{background:var(--t-card);box-shadow:0 30px 60px -40px rgba(0,0,0,.35)}
+html[data-theme] .ticket-main{border-right-color:var(--t-line)}
+html[data-theme] .ticket-side{background:var(--t-soft)}
+html[data-theme] .notch{background:var(--t-bg2)}
+html[data-theme] .inc b,html[data-theme] .extra b{color:var(--t-ink)}
+html[data-theme] .extra li{border-top-color:var(--t-line)}
+html[data-theme] .extra svg,html[data-theme] #visaName{color:var(--t-accent)}
+html[data-theme] .visa-switch button{color:var(--t-ink)}
+html[data-theme] .visa-switch button.on{background:var(--t-ink);border-color:var(--t-ink);color:#fff}
+
+/* часы, подбор, доверие, вопросы */
+html[data-theme] .clock{background:var(--t-card)}
+html[data-theme] .clock-time{color:var(--t-accent)}
+html[data-theme] input[type=range]{background:linear-gradient(90deg,var(--t-accent) var(--p,0%),var(--t-line) var(--p,0%))}
+html[data-theme] input[type=range]::-webkit-slider-thumb{background:var(--t-ink)}
+html[data-theme] .quiz{background:var(--t-soft)}
+html[data-theme] .quiz::after{border-color:rgba(0,0,0,.04)}
+html[data-theme] .quiz-bar span{background:var(--t-accent)}
+html[data-theme] .q-opts button i{background:var(--t-soft);color:var(--t-accent)}
+html[data-theme] .q-res small{color:var(--t-accent)}
+html[data-theme] .badge>b{color:var(--t-ink)}
+html[data-theme] .badge .stars{color:var(--t-btn)}
+html[data-theme] .pol figcaption{color:var(--t-accent)}
+html[data-theme] .acc summary{color:var(--t-ink)}
+html[data-theme] .acc summary::after{border-color:var(--t-accent)}
+
+/* заявка и подвал */
+html[data-theme] .lead-sec{background:var(--t-deep)}
+html[data-theme] .lead-sec::before{background:linear-gradient(90deg,rgba(10,20,22,.72),rgba(10,20,22,.35))}
+html[data-theme] .lead-sec h2{color:#fff}
+html[data-theme] .lead-sec h2 em{color:var(--t-hero-em)}
+html[data-theme] .form input:focus,html[data-theme] .form select:focus{border-color:var(--t-accent)}
+html[data-theme] .foot{background:var(--t-deep)}
+html[data-theme] .mbar a{background:var(--t-soft);color:var(--t-ink)}
+html[data-theme] .mbar .mbar-main{background:var(--t-btn);color:var(--t-btn-ink)}
+html[data-theme=mono] .day-photo img,html[data-theme=mono] .clock-photo img{filter:saturate(.88)}
+
+/* переключатель палитр (только для просмотра) */
+.themes{position:fixed;left:16px;bottom:16px;z-index:70;display:flex;align-items:center;gap:4px;padding:5px;border-radius:999px;background:rgba(255,255,255,.96);box-shadow:0 10px 30px -10px rgba(0,0,0,.35);font:600 13px "Onest",sans-serif}
+.themes span{padding:0 8px 0 10px;color:#666}
+.themes button{border:0;border-radius:999px;padding:8px 13px;background:none;font:inherit;color:#222;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.themes button i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.themes button.on{background:#222;color:#fff}
+@media (max-width:820px){html[data-theme] .hero::before{background:linear-gradient(180deg,rgba(10,20,22,.55),rgba(10,20,22,.45) 50%,rgba(10,20,22,.25))}}
+@media (max-width:820px){.themes{left:8px;right:8px;bottom:74px;justify-content:center}.themes span{display:none}.themes button{padding:8px 10px;font-size:12.5px}}

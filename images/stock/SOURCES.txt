@@ -1,0 +1,21 @@
+Фото со стоков Unsplash (лицензия Unsplash: бесплатно для коммерческого использования, указание автора не обязательно). Скачано 12.11.2026.
+Файл -> исходник images.unsplash.com/photo-<id>
+barcelona-mosaic.jpg  photo-1593368858664-a7fe556ab936
+barcelona-guell.jpg  photo-1722545358667-aed031bf982a
+naples-vesuvius.jpg  photo-1581242125825-f9faf0f350bd
+naples-street.jpg  photo-1599682715474-361182378581
+naples-sunset.jpg  photo-1593488524895-8f05d3e09181
+rome-colosseum.jpg  photo-1515542622106-78bda8ba0e5b
+rome-colosseum-dusk.jpg  photo-1552832230-c0197dd311b5
+istanbul-skyline.jpg  photo-1623439844752-524658b16ce6
+istanbul-hagia.jpg  photo-1623621534850-d325a1980c7e
+istanbul-interior.jpg  photo-1627374217288-a634624630d9
+corfu-town.jpg  photo-1682197289142-424218d0cd7c
+corfu-alley.jpg  photo-1729552634272-4cbecc18387d
+venice-salute.jpg  photo-1514890547357-a9ee288728e0
+venice-canal.jpg  photo-1558271736-cd043ef2e855
+venice-gondola.jpg  photo-1566984991763-91b985a3f9c2
+kotor-aerial.jpg  photo-1502824420498-012d4c4f0c42
+kotor-perast.jpg  photo-1672225460441-6eb1561fc977
+kotor-boats.jpg  photo-1700546592192-82781502506f
+sea-sunset.jpg  photo-1585793753011-397e6e4668d6
