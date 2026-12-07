@@ -519,7 +519,7 @@
 </nav>
 
 <script>(function(){var logo=document.querySelector('.logo img'),top=document.getElementById('top');
-function lg(){logo.src=top.classList.contains('solid')?'img2/logo.png':'img2/logo-light.png'}window.addEventListener('scroll',lg,{passive:true});lg();})();</script>
+function lg(){if(logo.closest('.c365-seasonal-mark'))return;logo.src=top.classList.contains('solid')?'img2/logo.png':'img2/logo-light.png'}window.addEventListener('scroll',lg,{passive:true});lg();})();</script>
 <script src="map-data.js?v=2"></script>
 <script src="app.js?v=32"></script>
 </body>
